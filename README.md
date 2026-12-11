@@ -19,7 +19,7 @@ Understand Git and GitHub version control.
 🛠️ Technologies Used
 C Programming
 Git
-GitHub
+GitHub : https://github.com/Ayush1046
 AI-assisted debugging
 
 Thank You!
