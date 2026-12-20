@@ -22,9 +22,22 @@ Git
 GitHub : https://github.com/Ayush1046
 AI-assisted debugging
 
-Thank You!
 
 Programming Through Problem Solving (PPS) - Self Learning Module
 
 Submitted by: Ayush Milind Petkar
 Roll No.: 95
+
+Report & Repository Structure Overview
+
+Assignment 1 (AI-Assisted Debugging): Three parts covering syntax errors (assignment1_a.c), conditional logic errors (assignment1_b.c), and infinite loop errors (assignment1_c.c), each showing the AI prompt, bug analysis, corrected code, and sample output.
+
+Assignment 2 (Single-Record File Handling): assignment2.c writing one student record to a text file with fprintf and reading it back with fgets.
+
+Assignment 3 (Multi-Record File Handling): assignment3.c using a loop to write multiple records to a text file with fprintf and reading all lines back with fgets.
+
+Assignment 4 (GitHub Version Control): Repository setup, file organization, and documentation via README.md.
+
+Assignment 5 (AI Code Documentation): assignment5.…
+
+Thank You!
